@@ -1,16 +1,25 @@
-# React + Vite
+# 🚀 HabitFlow: Habit Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+HabitFlow is a polished, responsive habit-tracking dashboard built with **React 18** and **Tailwind CSS**. This project demonstrates an "Engineering-First" approach to front-end development, focusing on state management, data persistence, and modern UI/UX principles.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
+## 🎯 Key Features
+* **Theming Engine:** Dynamic Light, Dark, and Emerald themes using CSS variables and Tailwind's dark mode architecture.
+* **Data Persistence:** Integrated with the **Web Storage API (LocalStorage)** via custom hooks to ensure user data remains consistent across sessions.
+* **Real-time Analytics:** Automatically calculates completion rates, active habit counts, and progress percentages using derived state.
+* **Responsive UI:** A mobile-first, grid-based layout that adapts perfectly from smartphones to high-resolution desktops.
+* **Micro-Interactions:** Smooth transitions and tactile feedback on habit completion to enhance user engagement.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Technical Implementation
+As a project focused on clean code and performance, HabitFlow implements several advanced React patterns:
 
-## Expanding the ESLint configuration
+* **Custom Hooks:** Abstracted logic into `useLocalStorage` and `useTheme` for better modularity and reusability.
+* **Optimized Rendering:** Used derived state calculations to keep the application fast and responsive.
+* **Component Architecture:** Followed an Atomic-style structure (Items -> Lists -> Dashboard) to ensure maintainable code.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Getting Started
+
+1. **Clone the repo:**
+   ```bash
+   git clone [https://github.com/YOUR_USERNAME/habit-flow.git](https://github.com/YOUR_USERNAME/habit-flow.git)
